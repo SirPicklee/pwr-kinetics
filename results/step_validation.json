@@ -1,0 +1,170 @@
+{
+  "params": {
+    "beta": [
+      0.000215,
+      0.001424,
+      0.001274,
+      0.002568,
+      0.000748,
+      0.000273
+    ],
+    "lambda": [
+      0.0124,
+      0.0305,
+      0.111,
+      0.301,
+      1.14,
+      3.01
+    ],
+    "genTime": 0.00002,
+    "betaTotal": 0.006502
+  },
+  "rtol": 1e-8,
+  "atol": 1e-10,
+  "rows": [
+    {
+      "dollars": -2,
+      "rhoPcm": -1300.3999999999999,
+      "omega1": -0.012177793403467935,
+      "periodInhour": -82.11668295466605,
+      "promptRoot": -975.4352589703194,
+      "promptJump": 0.33333333333333337,
+      "delayedAmplitudeSum": 0.3335183279930925,
+      "tEnd": 10,
+      "maxRelError": 1.535825253640155e-7,
+      "steps": 1358,
+      "rejected": 1,
+      "ms": 7.096900000000005
+    },
+    {
+      "dollars": -1,
+      "rhoPcm": -650.1999999999999,
+      "omega1": -0.011918363129750992,
+      "periodInhour": -83.90413927763021,
+      "promptRoot": -650.402999672318,
+      "promptJump": 0.5,
+      "delayedAmplitudeSum": 0.5003123541652866,
+      "tEnd": 10,
+      "maxRelError": 1.0598633271019509e-7,
+      "steps": 1174,
+      "rejected": 1,
+      "ms": 4.397099999999995
+    },
+    {
+      "dollars": -0.5,
+      "rhoPcm": -325.09999999999997,
+      "omega1": -0.011278715953340374,
+      "periodInhour": -88.66257507831234,
+      "promptRoot": -487.92079598472594,
+      "promptJump": 0.6666666666666667,
+      "delayedAmplitudeSum": 0.6670369957797749,
+      "tEnd": 10,
+      "maxRelError": 1.0286257967617729e-7,
+      "steps": 1014,
+      "rejected": 2,
+      "ms": 2.068700000000007
+    },
+    {
+      "dollars": -0.1,
+      "rhoPcm": -65.02,
+      "omega1": -0.0058110814014989826,
+      "periodInhour": -172.0850098128117,
+      "promptRoot": -357.9794793179566,
+      "promptJump": 0.9090909090909091,
+      "delayedAmplitudeSum": 0.909278744385284,
+      "tEnd": 10,
+      "maxRelError": 1.494551994385418e-7,
+      "steps": 770,
+      "rejected": 2,
+      "ms": 1.3410999999999973
+    },
+    {
+      "dollars": 0.1,
+      "rhoPcm": 65.02,
+      "omega1": 0.010142700547139068,
+      "periodInhour": 98.59307147563062,
+      "promptRoot": -293.0417515459152,
+      "promptJump": 1.1111111111111112,
+      "delayedAmplitudeSum": 1.1107682367180094,
+      "tEnd": 10,
+      "maxRelError": 2.3182653108300144e-7,
+      "steps": 772,
+      "rejected": 2,
+      "ms": 1.8186000000000035
+    },
+    {
+      "dollars": 0.5,
+      "rhoPcm": 325.09999999999997,
+      "omega1": 0.17439672775521292,
+      "periodInhour": 5.734052541419366,
+      "promptRoot": -163.36348606022204,
+      "promptJump": 2,
+      "delayedAmplitudeSum": 1.9900471593348978,
+      "tEnd": 10,
+      "maxRelError": 8.274161422683335e-7,
+      "steps": 1008,
+      "rejected": 1,
+      "ms": 1.7905000000000086
+    },
+    {
+      "dollars": 0.9,
+      "rhoPcm": 585.18,
+      "omega1": 2.6378391404231385,
+      "periodInhour": 0.379098173454045,
+      "promptRoot": -36.290396555840275,
+      "promptJump": 9.999999999999998,
+      "delayedAmplitudeSum": 8.272673526064997,
+      "tEnd": 10,
+      "maxRelError": 0.000032875693233958,
+      "steps": 5257,
+      "rejected": 0,
+      "ms": 7.858699999999999
+    },
+    {
+      "dollars": 1.2,
+      "rhoPcm": 780.2399999999999,
+      "omega1": 66.94804962048468,
+      "periodInhour": 0.014936954932500695,
+      "promptRoot": -4.004597921184489,
+      "promptJump": null,
+      "delayedAmplitudeSum": 2.904195129039108,
+      "tEnd": 0.2,
+      "maxRelError": 0.000018626868465876356,
+      "steps": 2443,
+      "rejected": 0,
+      "ms": 3.328400000000002
+    }
+  ],
+  "periodRows": [
+    {
+      "dollars": 0.05,
+      "window": [
+        749.700279841278,
+        1203.7286094821816
+      ],
+      "periodInhour": 227.01416482045187,
+      "periodSim": 227.0138700047605,
+      "relDiff": -0.0000012986665022252097
+    },
+    {
+      "dollars": 0.2,
+      "window": [
+        340.49512215292157,
+        414.25397847206796
+      ],
+      "periodInhour": 36.87942815957318,
+      "periodSim": 36.879380162001354,
+      "relDiff": -0.000001301472778214574
+    },
+    {
+      "dollars": 0.5,
+      "window": [
+        73.72046289357921,
+        85.18856797641794
+      ],
+      "periodInhour": 5.734052541419366,
+      "periodSim": 5.734045085790928,
+      "relDiff": -0.000001300237203016863
+    }
+  ]
+}
