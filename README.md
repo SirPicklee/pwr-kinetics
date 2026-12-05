@@ -2,6 +2,8 @@
 
 A browser-based transient simulator for a **3411 MWt four-loop pressurized water reactor**: six-group point kinetics, lumped fuel–cladding–coolant heat transfer, Doppler and moderator feedback, fission-product decay heat, a primary loop with a steam generator, reactor protection and control-rod controllers. It runs entirely in the browser (TypeScript, React, Recharts) on a stiff ODE solver written for this project. Every part is checked against an independent reference: exact analytic solutions, a published 12-digit benchmark suite, the Nordheim–Fuchs burst model and published plant data.
 
+![Control room: end-of-cycle core under LQR rod control while the turbine load ramps from 100 % to 60 % at 5 %/min](docs/control-room.jpg)
+
 The app has four tabs:
 
 - **Control room** — the plant runs live (1×, 10× or 60×). Change the turbine load, drive the rods by hand or switch on automatic control, press SCRAM, trip the coolant pumps or eject a control rod.
